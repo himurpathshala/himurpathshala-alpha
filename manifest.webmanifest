@@ -1,0 +1,23 @@
+{
+ "name": "হিমুর পাঠশালা — Himur Pathshala (Alpha)",
+ "short_name": "হিমুর পাঠশালা",
+ "lang": "bn",
+ "dir": "ltr",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#f4fbff",
+ "theme_color": "#17365d",
+ "icons": [
+  {
+   "src": "https://himurpathshala-pwa.pages.dev/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "https://himurpathshala-pwa.pages.dev/icons/icon-512-v2.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
