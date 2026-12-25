@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Himur Pathshala Lesson",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "date",
+    "day",
+    "subject",
+    "subjectLine",
+    "topic",
+    "goal",
+    "intro",
+    "sections",
+    "version"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}-day[0-9]+$"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "day": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "week": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subjectLine": {
+      "type": "string",
+      "minLength": 1
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1
+    },
+    "goal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "intro": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string"
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "cards"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "cards": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "title",
+                "text"
+              ],
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "speak": {
+                  "type": "string"
+                },
+                "cover": {
+                  "type": "string"
+                },
+                "className": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "heading": {
+            "type": "string"
+          },
+          "gridClass": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "render": {
+      "type": "object",
+      "description": "Phase2 render fields: titleLine, goalLine, listenText (full visible text), listenLabel"
+    },
+    "game": {
+      "type": "object",
+      "description": "heading + questions[{prompt,label,cover,options[{label,answer,feedback}]}]"
+    },
+    "links": {
+      "type": "array",
+      "description": "[{className,href(#...),label}] story/rhyme/etc"
+    }
+  }
+}
