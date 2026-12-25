@@ -1,0 +1,43 @@
+{
+  "background_color": "#fff3e0",
+  "categories": [
+    "education",
+    "kids"
+  ],
+  "description": "শিশুদের বাংলা বর্ণমালা, English ABC, আরবি হরফ ও সংখ্যা শেখা — খেলতে খেলতে শিখি, আনন্দে বড় হই!",
+  "dir": "ltr",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "https://himurpathshala-pwa.pages.dev/icons/icon-192-v2.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "https://himurpathshala-pwa.pages.dev/icons/icon-512-v2.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "https://himurpathshala-pwa.pages.dev/icons/maskable-512-v2.png",
+      "type": "image/png"
+    }
+  ],
+  "id": "https://himurpathshala-alpha.blogspot.com/",
+  "lang": "bn",
+  "name": "Himur Pathshala (Alpha)",
+  "orientation": "portrait",
+  "prefer_related_applications": false,
+  "scope": "https://himurpathshala-alpha.blogspot.com/",
+  "short_name": "Himur Pathshala",
+  "start_url": "https://himurpathshala-alpha.blogspot.com/",
+  "theme_color": "#17365d"
+}
