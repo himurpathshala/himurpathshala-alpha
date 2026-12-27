@@ -1,6 +1,6 @@
 # হিমুর পাঠশালা — Alpha (GitHub Pages)
 
-Testing v462 shell + content-এর standalone কপি। Blogger/Cloudflare-নির্ভর নয়;
+Testing v500 shell + content-এর standalone কপি। Blogger/Cloudflare-নির্ভর নয়;
 সব পথ relative, তাই project Pages (`/<repo>/`) ও root — দুটোতেই চলবে।
 
 ## প্রকাশ
