@@ -1194,39 +1194,16 @@ body.hp-print-561 .hp561-printing *{visibility:visible!important}
 
 footer .grass.v269-grasslinks{background:linear-gradient(180deg,#2e9e4f,#176b32);color:#eaffea}
 footer .grass.v269-grasslinks a{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35)}
-.topbar nav a{padding-top:10px;padding-bottom:10px}
 .blogwrap .blog-posts article p{max-width:760px}
 @media(max-width:640px){#hp-install{transform:scale(.94);transform-origin:left bottom}main,.view{scroll-padding-bottom:84px}}
 
 
 @media(max-width:640px){
- .mainnav .hp-archive-nav{display:flex!important}
- .mainnav{grid-template-columns:repeat(5,1fr)!important}
- #hp-install{bottom:76px;left:10px;transform:scale(.92);transform-origin:left bottom}
+ #hp-install{bottom:calc(72px + env(safe-area-inset-bottom,0px));left:8px;transform:scale(.94);transform-origin:left bottom}
  main,.view,footer{scroll-padding-bottom:150px}
- .topbar nav a{min-height:44px;display:inline-flex;align-items:center}
- .topbar .soc,.soc{min-width:44px;min-height:44px}
 }
 #hp-install.hp-hidden{display:none!important}
 .view:not(.active){content-visibility:hidden}
-footer .grass.v269-grasslinks a{white-space:nowrap}
 #view-arabic .ar-card,#view-arabic .letter-card{overflow:visible}
 @media(max-width:640px){.hero .badge,.v354-badge{margin-bottom:10px}}
 
-@media(max-width:640px){
- .topbar nav a{min-height:0;padding-top:8px;padding-bottom:8px}
- .topbar .soc,.soc{min-width:26px;min-height:24px;width:26px;height:24px}
- .socials{gap:2px}
- .mainnav{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:6px}
- .mainnav .pill{font-size:12.5px;padding:8px 1px;min-height:58px;justify-content:center;text-align:center;line-height:1.25;overflow-wrap:break-word}
- .mainnav .pill svg{width:18px;height:18px}
- .mainnav .pill .badge{font-size:11px;padding:0 4px}
- .mainnav .pill.parents{grid-column:span 1;flex-direction:column;font-size:12.5px;gap:3px}
- #hp-install{bottom:calc(72px + env(safe-area-inset-bottom,0px));left:8px;transform:scale(.94)}
-}
-@media(max-width:380px){
- .topbar .soc,.soc{min-width:23px;min-height:22px;width:23px;height:22px}
- .mainnav{gap:5px}
- .mainnav .pill,.mainnav .pill.parents{font-size:11.5px;min-height:54px}
-}
-footer .grass.v269-grasslinks a{white-space:normal}

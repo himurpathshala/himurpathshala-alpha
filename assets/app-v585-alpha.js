@@ -431,7 +431,7 @@ function build(){var list=document.getElementById('hpPlList');
   li.appendChild(num);li.appendChild(ti);li.appendChild(play);li.appendChild(rd);
   list.appendChild(li);});mark();}
 function fetchText(n){if(cache[n])return Promise.resolve(cache[n]);
- return fetch(BASE+'/fragments/v584/view-story'+n+'.html').then(function(r){
+ return fetch(BASE+'/fragments/v585/view-story'+n+'.html').then(function(r){
   if(!r.ok)throw new Error(r.status);return r.text();}).then(function(txt){
   var best='',re=/data-speak='([^']*)'/g,m;
   while((m=re.exec(txt))){if(m[1].length>best.length)best=m[1];}
@@ -659,7 +659,7 @@ function build(){var list=document.getElementById('hpPoemList');
   list.appendChild(li);});mark();}
 function decode(t){var ta=document.createElement('textarea');ta.innerHTML=t;return ta.value;}
 function fetchText(slug){if(cache[slug])return Promise.resolve(cache[slug]);
- return fetch(BASE+'/fragments/v584/view-poem-'+slug+'.html').then(function(r){
+ return fetch(BASE+'/fragments/v585/view-poem-'+slug+'.html').then(function(r){
   if(!r.ok)throw new Error(r.status);return r.text();}).then(function(txt){
   var all=[],re=/data-speak='([^']*)'/g,m;
   while((m=re.exec(txt)))all.push(decode(m[1]));
