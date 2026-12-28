@@ -15,19 +15,19 @@
     {
       "purpose": "any",
       "sizes": "192x192",
-      "src": "https://himurpathshala-pwa.pages.dev/icons/icon-192-v2.png",
+      "src": "https://himurpathshala-pwa.pages.dev/icons/icon-192-v3.png",
       "type": "image/png"
     },
     {
       "purpose": "any",
       "sizes": "512x512",
-      "src": "https://himurpathshala-pwa.pages.dev/icons/icon-512-v2.png",
+      "src": "https://himurpathshala-pwa.pages.dev/icons/icon-512-v3.png",
       "type": "image/png"
     },
     {
       "purpose": "maskable",
       "sizes": "512x512",
-      "src": "https://himurpathshala-pwa.pages.dev/icons/maskable-512-v2.png",
+      "src": "https://himurpathshala-pwa.pages.dev/icons/maskable-512-v3.png",
       "type": "image/png"
     }
   ],
