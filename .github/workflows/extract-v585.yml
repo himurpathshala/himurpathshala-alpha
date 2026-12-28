@@ -1,0 +1,36 @@
+name: Extract ALPHA v585
+on:
+  push:
+    paths:
+      - '.github/workflows/extract-v585.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract v585 to repository root
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/alpha
+          mkdir -p /tmp/alpha
+          unzip -q himurpathshala-alpha-github.zip -d /tmp/alpha
+          SRC=/tmp/alpha
+          if [ ! -f "$SRC/index.html" ]; then
+            TOP=$(find /tmp/alpha -mindepth 1 -maxdepth 1 -type d)
+            COUNT=$(printf '%s\n' "$TOP" | grep -c . || true)
+            if [ "$COUNT" = "1" ] && [ -f "$TOP/index.html" ]; then
+              SRC="$TOP"
+            fi
+          fi
+          test -f "$SRC/index.html"
+          rsync -a --delete --exclude='.git/' --exclude='.github/' --exclude='himurpathshala-alpha-github.zip' "$SRC"/ ./
+          rm -f himurpathshala-alpha-github.zip .github/workflows/extract-v585.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Deploy ALPHA v585 extracted"
+          git push
