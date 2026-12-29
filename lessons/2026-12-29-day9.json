@@ -1,0 +1,208 @@
+{
+ "schemaVersion": 1,
+ "id": "2026-12-29-day9",
+ "date": "2026-12-29",
+ "day": 9,
+ "week": 2,
+ "subject": "English",
+ "subjectLine": "দিন ৯ · English বর্ণমালা",
+ "topic": "U V W X Y Z চিনি",
+ "goal": "U, V, W, X, Y, Z — ছয়টি বর্ণ চেনা আর প্রতিটি বর্ণের একটি করে English শব্দ বাংলা অর্থসহ বলা",
+ "intro": "আজ মঙ্গলবার, English-এর দিন। আজ শিখব English বর্ণমালার শেষ ছয় বন্ধু: U, V, W, X, Y, Z। U-তে Umbrella মানে ছাতা, V-তে Volleyball মানে ভলিবল, W-তে Watch মানে হাতঘড়ি, X-তে X-ray মানে এক্স-রে, Y-তে Yogurt মানে দই, Z-তে Zebra মানে জেব্রা। তারপর গল্প পিঁপড়া ও ফড়িং, ছড়া U V W X Y Z, আর বর্ণ মেলাই খেলা। খেলতে খেলতে শিখি, আনন্দে বড় হই!",
+ "sections": [
+  {
+   "id": "letters",
+   "title": "U V W X Y Z চিনি",
+   "heading": "🔤 U V W X Y Z — কার্ডে ট্যাপ করে শোনো",
+   "gridClass": "v385-grid",
+   "cards": [
+    {
+     "title": "U — Umbrella",
+     "text": "ছাতা। বৃষ্টিতে ছাতা মাথায় দিই।",
+     "className": "kw18 zn16",
+     "speak": "ছাতা। বৃষ্টিতে ছাতা মাথায় দিই।",
+     "speakBn": "ছাতা। ইংরেজিতে বলো।",
+     "speakEn": "U for Umbrella. Umbrella.",
+     "cover": "d9-umbrella"
+    },
+    {
+     "title": "V — Volleyball",
+     "text": "ভলিবল। ভলিবল জালের ওপর দিয়ে খেলি।",
+     "className": "kw18 zo16",
+     "speak": "ভলিবল। ভলিবল জালের ওপর দিয়ে খেলি।",
+     "speakBn": "ভলিবল। ইংরেজিতে বলো।",
+     "speakEn": "V for Volleyball. Volleyball.",
+     "cover": "d9-volleyball"
+    },
+    {
+     "title": "W — Watch",
+     "text": "হাতঘড়ি। হাতঘড়ি দেখে সময় জানি।",
+     "className": "kw18 zp16",
+     "speak": "হাতঘড়ি। হাতঘড়ি দেখে সময় জানি।",
+     "speakBn": "হাতঘড়ি। ইংরেজিতে বলো।",
+     "speakEn": "W for Watch. Watch.",
+     "cover": "d9-watch"
+    },
+    {
+     "title": "X — X-ray",
+     "text": "এক্স-রে। এক্স-রেতে হাড় দেখা যায়। X-ray-তে X শুরুতে, fox-এ X-এর ধ্বনি শেষে।",
+     "className": "kw18 zq16",
+     "speak": "এক্স-রে। এক্স-রেতে হাড় দেখা যায়। X-ray-তে X শুরুতে, fox-এ X-এর ধ্বনি শেষে।",
+     "speakBn": "এক্স-রে। ইংরেজিতে বলো।",
+     "speakEn": "X for X-ray. X-ray.",
+     "cover": "d9-xray"
+    },
+    {
+     "title": "Y — Yogurt",
+     "text": "দই। দই খেতে মজা লাগে।",
+     "className": "kw18 zn16",
+     "speak": "দই। দই খেতে মজা লাগে।",
+     "speakBn": "দই। ইংরেজিতে বলো।",
+     "speakEn": "Y for Yogurt. Yogurt.",
+     "cover": "d9-yogurt"
+    },
+    {
+     "title": "Z — Zebra",
+     "text": "জেব্রা। জেব্রার গায়ে সাদা-কালো ডোরা।",
+     "className": "kw18 zo16",
+     "speak": "জেব্রা। জেব্রার গায়ে সাদা-কালো ডোরা।",
+     "speakBn": "জেব্রা। ইংরেজিতে বলো।",
+     "speakEn": "Z for Zebra. Zebra.",
+     "cover": "d9-zebra"
+    }
+   ]
+  }
+ ],
+ "game": {
+  "id": "letter-match",
+  "title": "বর্ণ মেলাই",
+  "heading": "🌟 বর্ণ মেলাই: সঠিক উত্তরে ট্যাপ করো",
+  "questions": [
+   {
+    "prompt": "কোনটি Z?",
+    "label": "কোনটি Z? 🔊",
+    "cover": "d9-zebra",
+    "options": [
+     {
+      "label": "U",
+      "answer": "U",
+      "feedback": "Try again."
+     },
+     {
+      "label": "Z",
+      "answer": "Z",
+      "feedback": "Great job! Correct!"
+     },
+     {
+      "label": "W",
+      "answer": "W",
+      "feedback": "Try again."
+     }
+    ]
+   },
+   {
+    "prompt": "ছাতা ইংরেজিতে কী?",
+    "label": "ছাতা ইংরেজিতে কী? 🔊",
+    "cover": "d9-umbrella",
+    "options": [
+     {
+      "label": "Watch",
+      "answer": "Watch",
+      "feedback": "Try again."
+     },
+     {
+      "label": "Umbrella",
+      "answer": "Umbrella",
+      "feedback": "Great job! Correct!"
+     },
+     {
+      "label": "Yogurt",
+      "answer": "Yogurt",
+      "feedback": "Try again."
+     }
+    ]
+   },
+   {
+    "prompt": "Zebra কোন বর্ণ দিয়ে শুরু?",
+    "label": "Zebra কোন বর্ণ দিয়ে শুরু? 🔊",
+    "cover": "d9-zebra",
+    "options": [
+     {
+      "label": "Y",
+      "answer": "Y",
+      "feedback": "Try again."
+     },
+     {
+      "label": "X",
+      "answer": "X",
+      "feedback": "Try again."
+     },
+     {
+      "label": "Z",
+      "answer": "Z",
+      "feedback": "Great job! Correct!"
+     }
+    ]
+   },
+   {
+    "prompt": "Watch-এর প্রথম বর্ণ কোনটি?",
+    "label": "Watch-এর প্রথম বর্ণ কোনটি? 🔊",
+    "cover": "d9-watch",
+    "options": [
+     {
+      "label": "W",
+      "answer": "W",
+      "feedback": "Great job! Correct!"
+     },
+     {
+      "label": "V",
+      "answer": "V",
+      "feedback": "Try again."
+     },
+     {
+      "label": "U",
+      "answer": "U",
+      "feedback": "Try again."
+     }
+    ]
+   }
+  ]
+ },
+ "story": {
+  "title": "পিঁপড়া ও ফড়িং",
+  "href": "#story33"
+ },
+ "rhyme": {
+  "title": "U V W X Y Z ছড়া",
+  "href": "#poem-uvwxyz"
+ },
+ "version": "2026-12-29.1",
+ "render": {
+  "titleLine": "দিন ৯ · U V W X Y Z চিনি",
+  "goalLine": "আজকের লক্ষ্য: U, V, W, X, Y, Z — ছয়টি বর্ণ চেনা আর প্রতিটি বর্ণের একটি করে English শব্দ বাংলা অর্থসহ বলা",
+  "listenText": "দিন নয়। U V W X Y Z চিনি। আজকের লক্ষ্য: U, V, W, X, Y, Z — ছয়টি বর্ণ চেনা আর প্রতিটি বর্ণের একটি করে English শব্দ বাংলা অর্থসহ বলা। আজ মঙ্গলবার, English-এর দিন। আজ শিখব English বর্ণমালার শেষ ছয় বন্ধু: U, V, W, X, Y, Z। U-তে Umbrella মানে ছাতা, V-তে Volleyball মানে ভলিবল, W-তে Watch মানে ঘড়ি, X-তে X-ray মানে এক্স-রে, Y-তে Yogurt মানে দই, Z-তে Zebra মানে জেব্রা। তারপর গল্প পিঁপড়া ও ফড়িং, ছড়া U V W X Y Z, আর বর্ণ মেলাই খেলা। খেলতে খেলতে শিখি, আনন্দে বড় হই!",
+  "listenLabel": "🔊 পুরো পাঠ শুনি"
+ },
+ "links": [
+  {
+   "className": "btn",
+   "href": "#story33",
+   "label": "📚 আজকের গল্প"
+  },
+  {
+   "className": "btn km17",
+   "href": "#poem-uvwxyz",
+   "label": "🎵 আজকের ছড়া"
+  },
+  {
+   "className": "btn ko17",
+   "href": "#stories",
+   "label": "📚 আরো গল্প"
+  },
+  {
+   "className": "btn",
+   "href": "#poems",
+   "label": "🎵 আরো ছড়া"
+  }
+ ]
+}
