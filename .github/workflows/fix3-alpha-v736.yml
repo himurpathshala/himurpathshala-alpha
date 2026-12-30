@@ -1,0 +1,37 @@
+name: Fix3 ALPHA v736 app
+on:
+  push:
+    paths:
+      - '.github/workflows/fix3-alpha-v736.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fix isBlogPage for GitHub subpath
+        run: |
+          python3 << 'PY'
+          import os, re
+          p = 'assets/app-v736.js'
+          s = open(p, encoding='utf-8').read()
+          i = s.find('isBlogPage')
+          print(repr(s[i-20:i+120]))
+          pat = re.compile(r'var isBlogPage\s*=\s*!!blogWrap\s*&&\s*window\.location\.pathname\s*!==\s*"/"\s*;')
+          print('matches', len(pat.findall(s)))
+          s2, n = pat.subn('var isBlogPage=!!blogWrap&&window.location.hostname.indexOf("blogspot")>-1&&window.location.pathname!=="/";', s)
+          assert n == 1, n
+          open(p, 'w', encoding='utf-8').write(s2)
+          for f in ['.github/workflows/fix2-alpha-v736.yml', '.github/workflows/fix3-alpha-v736.yml']:
+              if os.path.exists(f):
+                  os.remove(f)
+          PY
+      - name: Commit fix
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short
+          git commit -m 'Fix ALPHA v736 app SPA on GitHub subpath'
+          git push
