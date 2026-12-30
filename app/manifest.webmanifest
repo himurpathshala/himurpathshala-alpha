@@ -1,22 +1,35 @@
 {
- "name": "হিমুর পাঠশালা",
+ "name": "হিমুর পাঠশালা — Himur Pathshala",
  "short_name": "হিমুর পাঠশালা",
  "lang": "bn",
+ "dir": "ltr",
+ "description": "শিশুদের বাংলা বর্ণমালা, English ABC, আরবি হরফ, সংখ্যা গণনা, ছড়া ও গল্প — খেলতে খেলতে শিখি, সম্পূর্ণ ফ্রি। ইনস্টল করলে পাঠ ইন্টারনেট ছাড়াও খুলবে।",
+ "id": "./",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
+ "display_override": [
+  "standalone",
+  "minimal-ui"
+ ],
  "background_color": "#fff3e0",
  "theme_color": "#17365d",
+ "categories": [
+  "education",
+  "kids"
+ ],
  "icons": [
   {
    "src": "icons/icon-192-v3.png",
    "sizes": "192x192",
-   "type": "image/png"
+   "type": "image/png",
+   "purpose": "any"
   },
   {
    "src": "icons/icon-512-v3.png",
    "sizes": "512x512",
-   "type": "image/png"
+   "type": "image/png",
+   "purpose": "any"
   },
   {
    "src": "icons/maskable-512-v3.png",
@@ -28,19 +41,85 @@
  "shortcuts": [
   {
    "name": "আজকের পাঠ",
-   "url": "./#today"
+   "short_name": "আজকের পাঠ",
+   "description": "আজকের নতুন পাঠ সরাসরি খুলি",
+   "url": "./#today",
+   "icons": [
+    {
+     "src": "icons/shortcut-today.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
   },
   {
    "name": "বাংলা বর্ণমালা",
-   "url": "./#bangla"
+   "short_name": "বাংলা",
+   "description": "বাংলা অ আ ক খ শিখি",
+   "url": "./#bangla",
+   "icons": [
+    {
+     "src": "icons/shortcut-bangla.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
   },
   {
    "name": "English ABC",
-   "url": "./#english"
+   "short_name": "English",
+   "description": "English A B C শিখি",
+   "url": "./#english",
+   "icons": [
+    {
+     "src": "icons/shortcut-english.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
   },
   {
-   "name": "সংখ্যা শেখা",
-   "url": "./#numbers"
+   "name": "গণনা",
+   "short_name": "গণনা",
+   "description": "সংখ্যা গণনা শিখি",
+   "url": "./#numbers",
+   "icons": [
+    {
+     "src": "icons/shortcut-numbers.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "screenshots/today.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "আজকের পাঠ"
+  },
+  {
+   "src": "screenshots/bangla.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "বাংলা বর্ণমালা"
+  },
+  {
+   "src": "screenshots/english.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "English ABC"
+  },
+  {
+   "src": "screenshots/numbers.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "গণনা"
   }
  ]
 }
