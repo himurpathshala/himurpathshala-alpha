@@ -1,0 +1,32 @@
+name: Fix5 ALPHA v736 app
+on:
+  push:
+    paths:
+      - '.github/workflows/fix5-alpha-v736.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache-bust app script
+        run: |
+          python3 << 'PY'
+          import os
+          for p in ['app/index.html', 'index.html']:
+              s = open(p, encoding='utf-8').read()
+              s2 = s.replace('app-v736.js', 'app-v736.js?v=736b')
+              print(p, s != s2)
+              open(p, 'w', encoding='utf-8').write(s2)
+          for f in os.listdir('.github/workflows'):
+              os.remove(os.path.join('.github/workflows', f))
+          PY
+      - name: Commit fix
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short
+          git commit -m 'Cache-bust ALPHA v736 app script'
+          git push
