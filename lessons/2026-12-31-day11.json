@@ -138,11 +138,11 @@
  },
  "story": {
   "title": "আমাদের দেশ",
-  "href": "#bangla?class=1&focus=prose"
+  "href": "#bangla?class=1&focus=prose&open=amader-desh&from=today"
  },
  "rhyme": {
   "title": "প্রিয় ফুল শাপলা ফুল",
-  "href": "#poem-priyo-phul"
+  "href": "#poem-priyo-phul?from=today"
  },
  "version": "2026-12-31.1"
 }
