@@ -1,0 +1,27 @@
+name: Extract ALPHA v814
+on:
+  push:
+    paths:
+      - 'content-v814-alpha.zip'
+      - '.github/workflows/extract-alpha-v814.yml'
+permissions:
+  contents: write
+jobs:
+  extract:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract content
+        run: |
+          curl -fL -o content-v814-alpha.zip https://github.com/himurpathshala/himurpathshala-alpha/releases/download/v814-alpha-staging/content-v814-alpha.zip
+          rm -rf app assets fragments lessons today index.html manifest-alpha.json
+          unzip -o content-v814-alpha.zip
+          rm content-v814-alpha.zip .github/workflows/extract-alpha-v814.yml
+      - name: Commit extracted content
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Deploy ALPHA v814 content"
+          git push
